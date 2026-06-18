@@ -5,22 +5,12 @@ public class FizzBuzz
     // Method to apply FizzBuzz rules
     public string GetResult(int number)
     {
-        if (number % 3 == 0 && number % 5 == 0)
-        {
-            return "FizzBuzz";
-        }
-        else if (number % 3 == 0)
-        {
-            return "Fizz";
-        }
-        else if (number % 5 == 0)
-        {
-            return "Buzz";
-        }
-        else
-        {
-            return number.ToString();
-        }
+        var result = "";
+
+        if (number % 3 == 0) result += "Fizz";
+        if (number % 5 == 0) result += "Buzz";
+
+        return result == "" ? number.ToString() : result; //if not divisible by 3 or 5 print number itself
     }
 }
 
