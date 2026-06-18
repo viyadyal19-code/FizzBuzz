@@ -1,0 +1,28 @@
+C:\Projects\c#_Exercise\FizzBuzz\bin\Debug\net10.0\c#_Exercise.exe
+C:\Projects\c#_Exercise\FizzBuzz\bin\Debug\net10.0\c#_Exercise.deps.json
+C:\Projects\c#_Exercise\FizzBuzz\bin\Debug\net10.0\c#_Exercise.runtimeconfig.json
+C:\Projects\c#_Exercise\FizzBuzz\bin\Debug\net10.0\c#_Exercise.dll
+C:\Projects\c#_Exercise\FizzBuzz\bin\Debug\net10.0\c#_Exercise.pdb
+C:\Projects\c#_Exercise\FizzBuzz\obj\Debug\net10.0\c#_Exercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\c#_Exercise\FizzBuzz\obj\Debug\net10.0\c#_Exercise.AssemblyInfoInputs.cache
+C:\Projects\c#_Exercise\FizzBuzz\obj\Debug\net10.0\c#_Exercise.AssemblyInfo.cs
+C:\Projects\c#_Exercise\FizzBuzz\obj\Debug\net10.0\c#_Exercise.csproj.CoreCompileInputs.cache
+C:\Projects\c#_Exercise\FizzBuzz\obj\Debug\net10.0\c#_Exercise.dll
+C:\Projects\c#_Exercise\FizzBuzz\obj\Debug\net10.0\refint\c#_Exercise.dll
+C:\Projects\c#_Exercise\FizzBuzz\obj\Debug\net10.0\c#_Exercise.pdb
+C:\Projects\c#_Exercise\FizzBuzz\obj\Debug\net10.0\c#_Exercise.genruntimeconfig.cache
+C:\Projects\c#_Exercise\FizzBuzz\obj\Debug\net10.0\ref\c#_Exercise.dll
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\bin\Debug\net10.0\c#_Exercise.exe
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\bin\Debug\net10.0\c#_Exercise.deps.json
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\bin\Debug\net10.0\c#_Exercise.runtimeconfig.json
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\bin\Debug\net10.0\c#_Exercise.dll
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\bin\Debug\net10.0\c#_Exercise.pdb
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\obj\Debug\net10.0\c#_Exercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\obj\Debug\net10.0\c#_Exercise.AssemblyInfoInputs.cache
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\obj\Debug\net10.0\c#_Exercise.AssemblyInfo.cs
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\obj\Debug\net10.0\c#_Exercise.csproj.CoreCompileInputs.cache
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\obj\Debug\net10.0\c#_Exercise.dll
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\obj\Debug\net10.0\refint\c#_Exercise.dll
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\obj\Debug\net10.0\c#_Exercise.pdb
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\obj\Debug\net10.0\c#_Exercise.genruntimeconfig.cache
+C:\Projects\c#_Exercise\Git Solution\FizzBuzz\src\obj\Debug\net10.0\ref\c#_Exercise.dll
